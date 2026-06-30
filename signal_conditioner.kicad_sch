@@ -1,0 +1,1683 @@
+(kicad_sch
+	(version 20250114)
+	(generator "crosspoint_gen")
+	(generator_version "9.0")
+	(uuid "3879ff24-777c-4b3e-85fb-5f69ce962a3c")
+	(paper "A3")
+	(title_block
+		(title "IDC-16 Signal Conditioner — Top")
+		(rev "v1.0")
+		(company "Jurassic Jets")
+	)
+	(lib_symbols
+		(symbol "Connector_Generic:Conn_02x08_Odd_Even"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 1.27 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_02x08_Odd_Even"
+				(at 1.27 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_2x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_02x08_Odd_Even_1_1"
+				(rectangle
+					(start -1.27 8.89)
+					(end 3.81 -11.43)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 7.747)
+					(end 0 7.493)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -10.033)
+					(end 0 -10.287)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 7.747)
+					(end 2.54 7.493)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 5.207)
+					(end 2.54 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 2.667)
+					(end 2.54 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 0.127)
+					(end 2.54 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -2.413)
+					(end 2.54 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -4.953)
+					(end 2.54 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -7.493)
+					(end 2.54 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -10.033)
+					(end 2.54 -10.287)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 3.81)
+					(name "Pin_15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 7.62 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 5.08 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 3.81)
+					(name "Pin_10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 180)
+					(length 3.81)
+					(name "Pin_12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -7.62 180)
+					(length 3.81)
+					(name "Pin_14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -10.16 180)
+					(length 3.81)
+					(name "Pin_16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x08_Odd_Even")
+		(at 38.1000 57.1500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "18e9c9ba-b418-4fcc-8ba7-d222e12fff56")
+		(property "Reference" "J_W1"
+			(at 38.1000 53.3400 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+			)
+		)
+		(property "Value" "IDC-16"
+			(at 38.1000 60.9600 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+			)
+		)
+		(property "Footprint" "Connector_IDC:IDC-Header_2x08_P2.54mm_Vertical"
+			(at 38.1000 57.1500 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 38.1000 57.1500 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "crosspoint"
+				(path "/3879ff24-777c-4b3e-85fb-5f69ce962a3c"
+					(reference "J_W1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x08_Odd_Even")
+		(at 254.0000 57.1500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8865d6e9-d41c-4772-b734-c54c048f9e14")
+		(property "Reference" "J_E1"
+			(at 254.0000 53.3400 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+			)
+		)
+		(property "Value" "IDC-16"
+			(at 254.0000 60.9600 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+			)
+		)
+		(property "Footprint" "Connector_IDC:IDC-Header_2x08_P2.54mm_Vertical"
+			(at 254.0000 57.1500 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 254.0000 57.1500 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "crosspoint"
+				(path "/3879ff24-777c-4b3e-85fb-5f69ce962a3c"
+					(reference "J_E1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 76.2000 38.1000)
+		(size 60.9600 25.4000)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "f3bce71c-5ffb-4110-80f3-bb4a432fbc0e")
+		(property "Sheetname" "channel_0"
+			(at 76.2000 37.6000 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "channel.kicad_sch"
+			(at 76.2000 64.0000 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN" input
+			(at 76.2000 45.7200 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "5067b2c4-3860-4f2b-8fbd-95073070ef4d")
+		)
+		(pin "OUT" output
+			(at 137.1600 45.7200 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "06c00312-f2a1-465b-a2b5-497fd336c991")
+		)
+		(instances
+			(project "crosspoint"
+				(path "/3879ff24-777c-4b3e-85fb-5f69ce962a3c"
+					(page "2")
+				)
+			)
+		)
+	)
+	(label "W_pin_0"
+		(at 71.1200 45.7200 180)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "b2bcc347-624f-4d0a-8bb9-8ef9299f86fc")
+	)
+	(label "E_pin_0"
+		(at 142.2400 45.7200 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "2ae2e3fa-8c35-4e90-992a-4e4951ebf5a3")
+	)
+	(sheet
+		(at 76.2000 66.0400)
+		(size 60.9600 25.4000)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "ea6e4f9d-ca18-40e5-bae3-05b9cd3714ad")
+		(property "Sheetname" "channel_1"
+			(at 76.2000 65.5400 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "channel.kicad_sch"
+			(at 76.2000 91.9400 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN" input
+			(at 76.2000 73.6600 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "ebc425c7-08c8-4b01-8d81-6be3150a9586")
+		)
+		(pin "OUT" output
+			(at 137.1600 73.6600 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "ace49b00-3446-43ac-91c4-6399525f7949")
+		)
+		(instances
+			(project "crosspoint"
+				(path "/3879ff24-777c-4b3e-85fb-5f69ce962a3c"
+					(page "3")
+				)
+			)
+		)
+	)
+	(label "W_pin_1"
+		(at 71.1200 73.6600 180)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "0c4e7502-8282-43ac-8187-7819471eff26")
+	)
+	(label "E_pin_1"
+		(at 142.2400 73.6600 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "1495d91d-9eb0-46e4-b9f3-4193ecaebb74")
+	)
+	(sheet
+		(at 76.2000 93.9800)
+		(size 60.9600 25.4000)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "da010035-558e-4ab3-bcba-2d394149e2cc")
+		(property "Sheetname" "channel_2"
+			(at 76.2000 93.4800 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "channel.kicad_sch"
+			(at 76.2000 119.8800 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN" input
+			(at 76.2000 101.6000 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "d155d8ed-50a2-4b61-b095-a8559f51db40")
+		)
+		(pin "OUT" output
+			(at 137.1600 101.6000 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "72a87e31-23a2-4315-a739-cfff2f97026d")
+		)
+		(instances
+			(project "crosspoint"
+				(path "/3879ff24-777c-4b3e-85fb-5f69ce962a3c"
+					(page "4")
+				)
+			)
+		)
+	)
+	(label "W_pin_2"
+		(at 71.1200 101.6000 180)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "86784e27-3ae8-4ecd-961b-3c14253336cd")
+	)
+	(label "E_pin_2"
+		(at 142.2400 101.6000 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "14b437b3-edd9-4caf-81cd-d8badd2393b7")
+	)
+	(sheet
+		(at 76.2000 121.9200)
+		(size 60.9600 25.4000)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "dff4d8a5-4aef-4716-9625-1f2d91e52b35")
+		(property "Sheetname" "channel_3"
+			(at 76.2000 121.4200 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "channel.kicad_sch"
+			(at 76.2000 147.8200 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN" input
+			(at 76.2000 129.5400 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "dd3d1a02-eb73-4eb1-b1bf-9363969e3bd3")
+		)
+		(pin "OUT" output
+			(at 137.1600 129.5400 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "4a82d606-d7fa-4e2f-a083-41536c83b527")
+		)
+		(instances
+			(project "crosspoint"
+				(path "/3879ff24-777c-4b3e-85fb-5f69ce962a3c"
+					(page "5")
+				)
+			)
+		)
+	)
+	(label "W_pin_3"
+		(at 71.1200 129.5400 180)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "1cd05b71-6a6a-44bf-94f8-caa578b3922e")
+	)
+	(label "E_pin_3"
+		(at 142.2400 129.5400 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "7403c855-bc67-48e7-bd6c-41764042455e")
+	)
+	(sheet
+		(at 76.2000 149.8600)
+		(size 60.9600 25.4000)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "39ce0478-7c23-4b7c-b81e-8b733e5ac095")
+		(property "Sheetname" "channel_4"
+			(at 76.2000 149.3600 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "channel.kicad_sch"
+			(at 76.2000 175.7600 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN" input
+			(at 76.2000 157.4800 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "36eb6722-1e24-49c9-a3c5-978ae5435b68")
+		)
+		(pin "OUT" output
+			(at 137.1600 157.4800 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "4f2e1964-147a-4b90-9033-04d631368d00")
+		)
+		(instances
+			(project "crosspoint"
+				(path "/3879ff24-777c-4b3e-85fb-5f69ce962a3c"
+					(page "6")
+				)
+			)
+		)
+	)
+	(label "W_pin_4"
+		(at 71.1200 157.4800 180)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "17200a43-ba09-4e52-9047-e431445dabd4")
+	)
+	(label "E_pin_4"
+		(at 142.2400 157.4800 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "f0723f4f-8188-4d14-88ee-fcd118736160")
+	)
+	(sheet
+		(at 76.2000 177.8000)
+		(size 60.9600 25.4000)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "d3e12ec9-56b0-412e-8d3f-554facf0d044")
+		(property "Sheetname" "channel_5"
+			(at 76.2000 177.3000 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "channel.kicad_sch"
+			(at 76.2000 203.7000 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN" input
+			(at 76.2000 185.4200 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "95a00b62-ba58-44a0-b1b5-90a488df68f5")
+		)
+		(pin "OUT" output
+			(at 137.1600 185.4200 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "ed872ef0-bbf3-4ff9-aff6-57b9b7ce48ee")
+		)
+		(instances
+			(project "crosspoint"
+				(path "/3879ff24-777c-4b3e-85fb-5f69ce962a3c"
+					(page "7")
+				)
+			)
+		)
+	)
+	(label "W_pin_5"
+		(at 71.1200 185.4200 180)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "6a2df78e-e1ed-4608-833e-b2be2ce6af1c")
+	)
+	(label "E_pin_5"
+		(at 142.2400 185.4200 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "b3865cdd-8b25-4242-b1ae-4b541732d0ca")
+	)
+	(sheet
+		(at 76.2000 205.7400)
+		(size 60.9600 25.4000)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "f48c0796-020b-411b-8341-67d9d2519d6c")
+		(property "Sheetname" "channel_6"
+			(at 76.2000 205.2400 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "channel.kicad_sch"
+			(at 76.2000 231.6400 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN" input
+			(at 76.2000 213.3600 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "832c26e3-00a0-4d1e-a77a-02f69a28fc38")
+		)
+		(pin "OUT" output
+			(at 137.1600 213.3600 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "8919e6bb-02e6-41c5-ac39-f76a3503f385")
+		)
+		(instances
+			(project "crosspoint"
+				(path "/3879ff24-777c-4b3e-85fb-5f69ce962a3c"
+					(page "8")
+				)
+			)
+		)
+	)
+	(label "W_pin_6"
+		(at 71.1200 213.3600 180)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "389e2eb8-3b55-46b9-b74f-9c3eca9f00ca")
+	)
+	(label "E_pin_6"
+		(at 142.2400 213.3600 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "721cf702-256e-480b-b951-9eff7f166f28")
+	)
+	(sheet
+		(at 76.2000 233.6800)
+		(size 60.9600 25.4000)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "d03f7610-f96f-46a7-b357-c020a296c983")
+		(property "Sheetname" "channel_7"
+			(at 76.2000 233.1800 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "channel.kicad_sch"
+			(at 76.2000 259.5800 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN" input
+			(at 76.2000 241.3000 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "c4b5696c-526c-4281-91c1-c9a84421997a")
+		)
+		(pin "OUT" output
+			(at 137.1600 241.3000 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "8e3355e2-6d0b-4adf-a0ad-e1f14c6eee17")
+		)
+		(instances
+			(project "crosspoint"
+				(path "/3879ff24-777c-4b3e-85fb-5f69ce962a3c"
+					(page "9")
+				)
+			)
+		)
+	)
+	(label "W_pin_7"
+		(at 71.1200 241.3000 180)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "08269108-b1ae-41d2-806d-a4a3bb65b9e1")
+	)
+	(label "E_pin_7"
+		(at 142.2400 241.3000 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "591210de-0c57-4876-ac92-985833d4efda")
+	)
+	(sheet
+		(at 165.1000 38.1000)
+		(size 60.9600 25.4000)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "34cb8733-90c0-4b91-b136-1fa63c9c5778")
+		(property "Sheetname" "channel_8"
+			(at 165.1000 37.6000 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "channel.kicad_sch"
+			(at 165.1000 64.0000 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN" input
+			(at 165.1000 45.7200 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "ef30999b-8352-45e9-8e06-3902ac7a8707")
+		)
+		(pin "OUT" output
+			(at 226.0600 45.7200 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "e074acb0-a6da-423f-9134-b6bc5d29d67d")
+		)
+		(instances
+			(project "crosspoint"
+				(path "/3879ff24-777c-4b3e-85fb-5f69ce962a3c"
+					(page "10")
+				)
+			)
+		)
+	)
+	(label "W_pin_8"
+		(at 160.0200 45.7200 180)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "a259611c-66c1-4fc1-9fd8-cd94bd64d6ad")
+	)
+	(label "E_pin_8"
+		(at 231.1400 45.7200 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "9e113624-9e75-457f-a621-c2dfcce1bea5")
+	)
+	(sheet
+		(at 165.1000 66.0400)
+		(size 60.9600 25.4000)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "3b969bc4-e309-4022-bc77-2591c948734a")
+		(property "Sheetname" "channel_9"
+			(at 165.1000 65.5400 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "channel.kicad_sch"
+			(at 165.1000 91.9400 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN" input
+			(at 165.1000 73.6600 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "c535eafb-8948-4744-829a-2d4d80016b83")
+		)
+		(pin "OUT" output
+			(at 226.0600 73.6600 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "397d26a1-ddf6-48de-90ca-f1578058be58")
+		)
+		(instances
+			(project "crosspoint"
+				(path "/3879ff24-777c-4b3e-85fb-5f69ce962a3c"
+					(page "11")
+				)
+			)
+		)
+	)
+	(label "W_pin_9"
+		(at 160.0200 73.6600 180)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "e393bc67-c628-40e0-833b-b617eaeb6ab1")
+	)
+	(label "E_pin_9"
+		(at 231.1400 73.6600 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "e6056233-9524-4cfb-bae5-fcd0f2d60035")
+	)
+	(sheet
+		(at 165.1000 93.9800)
+		(size 60.9600 25.4000)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "fd19c531-6906-4d94-886c-791d8dae665d")
+		(property "Sheetname" "channel_10"
+			(at 165.1000 93.4800 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "channel.kicad_sch"
+			(at 165.1000 119.8800 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN" input
+			(at 165.1000 101.6000 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "44b59dc0-2475-4dd5-9e99-fb6d810741a0")
+		)
+		(pin "OUT" output
+			(at 226.0600 101.6000 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "7b88b89d-74c5-49b1-a243-15cadd934ab7")
+		)
+		(instances
+			(project "crosspoint"
+				(path "/3879ff24-777c-4b3e-85fb-5f69ce962a3c"
+					(page "12")
+				)
+			)
+		)
+	)
+	(label "W_pin_10"
+		(at 160.0200 101.6000 180)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "ca08630e-9b45-498b-84f4-6f55d2cbb0d1")
+	)
+	(label "E_pin_10"
+		(at 231.1400 101.6000 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "78162b38-2895-4638-9d1e-999ac1c68564")
+	)
+	(sheet
+		(at 165.1000 121.9200)
+		(size 60.9600 25.4000)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "f994c45d-56eb-4445-b7af-4b26c11df211")
+		(property "Sheetname" "channel_11"
+			(at 165.1000 121.4200 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "channel.kicad_sch"
+			(at 165.1000 147.8200 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN" input
+			(at 165.1000 129.5400 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "489cf8d2-db2d-4ba6-b608-7c433c188b7e")
+		)
+		(pin "OUT" output
+			(at 226.0600 129.5400 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "e1a1499a-7262-4cf2-a729-c6de37322913")
+		)
+		(instances
+			(project "crosspoint"
+				(path "/3879ff24-777c-4b3e-85fb-5f69ce962a3c"
+					(page "13")
+				)
+			)
+		)
+	)
+	(label "W_pin_11"
+		(at 160.0200 129.5400 180)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "362640e6-fd59-438f-9107-59a10ca853c0")
+	)
+	(label "E_pin_11"
+		(at 231.1400 129.5400 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "1a70b0b0-865d-41d1-954d-bcca98e775b5")
+	)
+	(sheet
+		(at 165.1000 149.8600)
+		(size 60.9600 25.4000)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "6d0b89c3-18bd-4f5a-ae81-836fa399029f")
+		(property "Sheetname" "channel_12"
+			(at 165.1000 149.3600 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "channel.kicad_sch"
+			(at 165.1000 175.7600 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN" input
+			(at 165.1000 157.4800 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "586e7cac-1631-4573-8aec-53c8fb5e1b71")
+		)
+		(pin "OUT" output
+			(at 226.0600 157.4800 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "9a93a4d5-4847-4b39-81ed-df27bbdd7801")
+		)
+		(instances
+			(project "crosspoint"
+				(path "/3879ff24-777c-4b3e-85fb-5f69ce962a3c"
+					(page "14")
+				)
+			)
+		)
+	)
+	(label "W_pin_12"
+		(at 160.0200 157.4800 180)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "e0fa0492-7e93-4b45-b226-051d7c1350c6")
+	)
+	(label "E_pin_12"
+		(at 231.1400 157.4800 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "a75e25fa-4370-4eb8-b8a3-772832086f4f")
+	)
+	(sheet
+		(at 165.1000 177.8000)
+		(size 60.9600 25.4000)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "594d85c2-b44b-4efd-9626-974535a06401")
+		(property "Sheetname" "channel_13"
+			(at 165.1000 177.3000 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "channel.kicad_sch"
+			(at 165.1000 203.7000 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN" input
+			(at 165.1000 185.4200 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "fd5eaadb-e04d-415b-a765-4f4b8e250cf3")
+		)
+		(pin "OUT" output
+			(at 226.0600 185.4200 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "cfccc389-0723-4e8a-ac16-edcea9cb082a")
+		)
+		(instances
+			(project "crosspoint"
+				(path "/3879ff24-777c-4b3e-85fb-5f69ce962a3c"
+					(page "15")
+				)
+			)
+		)
+	)
+	(label "W_pin_13"
+		(at 160.0200 185.4200 180)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "59e1ff39-f096-483d-b685-43beb4b220e4")
+	)
+	(label "E_pin_13"
+		(at 231.1400 185.4200 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "734219b1-ba30-4b02-b012-2cfd7f2e9c0c")
+	)
+	(sheet
+		(at 165.1000 205.7400)
+		(size 60.9600 25.4000)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "f42af617-3152-4a37-ad71-9327c0719eb8")
+		(property "Sheetname" "channel_14"
+			(at 165.1000 205.2400 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "channel.kicad_sch"
+			(at 165.1000 231.6400 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN" input
+			(at 165.1000 213.3600 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "518d7e4e-4599-439d-adfe-eb9b0cb2619c")
+		)
+		(pin "OUT" output
+			(at 226.0600 213.3600 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "f678c682-44fe-4cd4-bd64-486a3c90e99e")
+		)
+		(instances
+			(project "crosspoint"
+				(path "/3879ff24-777c-4b3e-85fb-5f69ce962a3c"
+					(page "16")
+				)
+			)
+		)
+	)
+	(label "W_pin_14"
+		(at 160.0200 213.3600 180)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "4d4fff39-3194-4705-9730-56fcc91723c4")
+	)
+	(label "E_pin_14"
+		(at 231.1400 213.3600 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "c4218a5a-b1db-4425-b74f-66e0592eda11")
+	)
+	(sheet
+		(at 165.1000 233.6800)
+		(size 60.9600 25.4000)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0000))
+		(uuid "88cb348d-72ce-4371-b20c-021729ad7b7c")
+		(property "Sheetname" "channel_15"
+			(at 165.1000 233.1800 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "channel.kicad_sch"
+			(at 165.1000 259.5800 0)
+			(effects
+				(font
+					(size 1.2700 1.2700)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN" input
+			(at 165.1000 241.3000 180)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "c60dd1ff-4aee-4503-bcea-4ba2ef2d778a")
+		)
+		(pin "OUT" output
+			(at 226.0600 241.3000 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+			(uuid "8dd002c6-14b8-4dd5-96b5-70bbd6c50f9a")
+		)
+		(instances
+			(project "crosspoint"
+				(path "/3879ff24-777c-4b3e-85fb-5f69ce962a3c"
+					(page "17")
+				)
+			)
+		)
+	)
+	(label "W_pin_15"
+		(at 160.0200 241.3000 180)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "bddad9c7-e409-4a6c-92b1-3f5c7fb1bb80")
+	)
+	(label "E_pin_15"
+		(at 231.1400 241.3000 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "6ff01788-08f8-4b64-a678-aab040e70834")
+	)
+	(sheet_instances
+		(path "/" (page "1"))
+	)
+	(embedded_fonts no)
+)
