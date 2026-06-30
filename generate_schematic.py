@@ -346,6 +346,26 @@ def build_top_sheet(out_path: Path, channel_sheet_uuids: list[str],
     )
 
 
+def _patch_kicad_pro(pro_path: Path, root_uuid: str) -> None:
+    """Update the project file's `sheets` entry to reference the
+    freshly-generated root sheet UUID. The .kicad_pro is otherwise
+    user-editable (DRC rules, ERC severities, net classes), so we
+    only touch the one field that has to stay in sync with the
+    schematic root."""
+    import json
+    if pro_path.exists():
+        pro = json.loads(pro_path.read_text())
+    else:
+        # Bootstrap a minimal project file. KiCad fills in defaults
+        # for missing fields on first open.
+        pro = {
+            "meta": {"filename": pro_path.name, "version": 3},
+            "sheets": [],
+        }
+    pro["sheets"] = [[root_uuid, "signal_conditioner"]]
+    pro_path.write_text(json.dumps(pro, indent=2) + "\n")
+
+
 def main() -> int:
     root_uuid = gs.u()
     channel_sheet_uuids = [gs.u() for _ in range(N_CHANNELS)]
@@ -364,6 +384,10 @@ def main() -> int:
     build_top_sheet(out_dir / "signal_conditioner.kicad_sch",
                     channel_sheet_uuids, root_uuid)
     print(f"  → {out_dir / 'signal_conditioner.kicad_sch'}")
+
+    print("patching signal_conditioner.kicad_pro (sheets entry)...")
+    _patch_kicad_pro(out_dir / "signal_conditioner.kicad_pro", root_uuid)
+    print(f"  → {out_dir / 'signal_conditioner.kicad_pro'}")
 
     print()
     print("done. Next steps:")
