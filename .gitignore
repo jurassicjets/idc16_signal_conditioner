@@ -1,0 +1,20 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# macOS metadata
+.DS_Store
+
+# Generated build outputs
+output_*/
+
+# KiCad backup / lock files
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+fp-info-cache
+*.kicad_prl
+~*.lck
+
+# Local virtualenv (dev only)
+.venv/
